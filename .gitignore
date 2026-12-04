@@ -1,0 +1,21 @@
+# Python bytecode and cache
+__pycache__/
+.pytest_cache/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Local vector database & saved chats
+chroma_db/
+vector_db/
+saved_chats/
+
+# IDE / OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

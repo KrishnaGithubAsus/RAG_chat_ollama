@@ -1,0 +1,15 @@
+Project Helios — Internal Engineering Notes (Confidential)
+Last Updated: November 2026
+Lead Architect: Meera Nair
+
+1. Deployment & Port Configuration
+Project Helios runs its primary telemetry collector on internal port 9472 over gRPC.
+The fallback REST health-check endpoint listens on port 9475 at /helios/v2/pulse.
+Do not deploy Helios builds on Fridays after 14:30 IST without written sign-off from Meera Nair.
+
+2. Storage & Retention Policy
+Raw sensor packets are buffered in Redis for 45 minutes before batch-archival to Parquet files.
+Cold Parquet archives are stored under the S3 bucket s3://helios-telemetry-vault-ap-south and retained for exactly 410 days.
+
+3. Incident Escalation Code
+If packet loss exceeds 3.5% for 5 consecutive minutes, on-call engineers must trigger Runbook HELIOS-RB-09 and page the #helios-oncall-red channel.
