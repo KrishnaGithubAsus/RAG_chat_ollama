@@ -11,7 +11,6 @@
 [![Sentence Transformers](https://img.shields.io/badge/Embeddings-all--MiniLM--L6--v2-FFD21E?style=for-the-badge)](https://www.sbert.net/)
 [![SQLite](https://img.shields.io/badge/Vector%20DB-SQLite%20%2B%20NumPy-003B57?style=for-the-badge)](https://www.sqlite.org/)
 [![pypdf](https://img.shields.io/badge/PDF-pypdf-FF6B35?style=for-the-badge)](https://pypdf.readthedocs.io/)
-[![Day 2](https://img.shields.io/badge/Milestone-Day%202%20Complete-22C55E?style=for-the-badge)](#)
 
 </div>
 
